@@ -1,0 +1,420 @@
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f7f8fa;
+  color: #24332f;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-nav {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.dashboard-logo {
+  font-size: 25px;
+  font-weight: 700;
+  color: #183f35;
+  text-decoration: none;
+}
+
+.dashboard-logo span {
+  color: #b58b54;
+}
+
+.dashboard-logout {
+  padding: 10px 22px;
+  border: 1px solid #d9e2dd;
+  border-radius: 8px;
+  background: white;
+  color: #24483d;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+}
+
+.dashboard-welcome {
+  margin-bottom: 35px;
+}
+
+.dashboard-welcome h1 {
+  font-size: 32px;
+  margin: 0 0 12px;
+  color: #183f35;
+  font-weight: 700;
+}
+
+.dashboard-welcome p {
+  color: #78847f;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.dashboard-profile {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  margin-bottom: 35px;
+}
+
+.profile-avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: #e7f0eb;
+  color: #24483d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.profile-tag {
+  color: #b58b54;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.profile-info h2 {
+  margin: 8px 0;
+  font-size: 22px;
+}
+
+.profile-info p {
+  margin: 0 0 12px;
+  color: #7b8580;
+  font-size: 14px;
+}
+
+.traveller-badge {
+  display: inline-block;
+  padding: 6px 13px;
+  border-radius: 20px;
+  background: #edf5f0;
+  color: #32634f;
+  font-size: 12px;
+}
+
+.dashboard-trips {
+  background: white;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.trips-heading h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+  color: #183f35;
+}
+
+.trips-heading p {
+  margin: 0;
+  color: #87918c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.empty-trips {
+  text-align: center;
+  padding: 55px 15px;
+}
+
+.empty-trip-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.empty-trips h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.empty-trips p {
+  color: #87918c;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.explore-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 23px;
+  border-radius: 8px;
+  background: #24483d;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.explore-link:hover {
+  background: #18372f;
+}
+
+@media (max-width: 600px) {
+  .dashboard-container {
+    margin: 35px auto;
+  }
+
+  .dashboard-profile {
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .dashboard-trips {
+    padding: 22px;
+  }
+}
+
+/* SAVED DAY-WISE ITINERARY */
+
+.saved-itinerary {
+  border-top: 1px solid #eae6df;
+  margin-top: 22px;
+  padding-top: 15px;
+}
+
+.itinerary-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f2eb;
+  color: #24473f;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.itinerary-toggle:hover {
+  background: #ebe5d9;
+}
+
+.itinerary-toggle span:last-child {
+  font-size: 22px;
+  color: #ad8954;
+}
+
+.saved-itinerary-content {
+  padding: 22px 8px 5px;
+}
+
+.saved-day {
+  border-left: 2px solid #b18a52;
+  padding: 3px 0 15px 20px;
+  margin-bottom: 20px;
+}
+
+.saved-day h4 {
+  color: #173b35;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+.saved-activity {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.saved-activity-time {
+  min-width: 100px;
+  color: #a17b47;
+  font-size: 13px;
+  font-weight: 700;
+  padding-top: 2px;
+}
+
+.saved-activity h5 {
+  margin: 0 0 6px;
+  color: #30483f;
+  font-size: 15px;
+}
+
+.saved-activity p,
+.no-itinerary {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .saved-activity {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+/* Premium booking button */
+.booking-controls {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #eee8df;
+}
+
+.booking-controls button {
+  width: 100%;
+  padding: 16px 22px;
+  border: 1px solid #24473f;
+  border-radius: 12px;
+  background: #24473f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.booking-controls button:hover {
+  background: #ad8954;
+  border-color: #ad8954;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(36, 71, 63, 0.15);
+}
+
+.booking-controls button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.booking-controls p {
+  color: #68766f;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.booking-controls strong {
+  color: #24473f;
+  text-transform: capitalize;
+}
+.premium-booking-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  margin-top: 20px;
+  background: #173b35;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.premium-booking-btn:hover {
+  background: #ad8954;
+  padding-left: 30px;
+}
+
+.booking-arrow {
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.premium-booking-btn:hover .booking-arrow {
+  transform: translate(4px, -4px);
+}
+
+.premium-booking-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.dashboard-page .trip-card .booking-controls .cancel-booking-btn {
+  display: flex !important;
+  width: 100% !important;
+  min-height: 62px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 18px 25px !important;
+  margin: 20px 0 !important;
+  background: #783c3c !important;
+  color: #ffffff !important;
+  border: 1px solid #783c3c !important;
+  border-radius: 8px !important;
+  font-family: Georgia, serif !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+  transition: all 0.3s ease !important;
+}
+
+.dashboard-page .trip-card .booking-controls .cancel-booking-btn:hover {
+  background: #a65d51 !important;
+  border-color: #a65d51 !important;
+}
+
+.dashboard-page .trip-card .booking-controls .cancel-booking-btn:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+}
+
+.dashboard-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.dashboard-admin-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  border: 1px solid #ad8954;
+  border-radius: 6px;
+  background: #173b35;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.dashboard-admin-link:hover {
+  background: #ad8954;
+  border-color: #ad8954;
+  color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .dashboard-nav-actions {
+    gap: 8px;
+  }
+
+  .dashboard-admin-link {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
