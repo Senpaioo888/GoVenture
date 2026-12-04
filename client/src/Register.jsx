@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import API_BASE_URL from './api'
-import './Register.css'
+import './register.css'
 
 function Register() {
   const [name, setName] = useState('')
