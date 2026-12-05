@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import API_BASE_URL from './api'
-import './Dashboard.css'
+import "./dashboard.css";
 
 function Dashboard() {
   const navigate = useNavigate()
